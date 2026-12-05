@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-chekube-night: #0c1210;
+  --color-chekube-surface: #141d18;
+  --color-chekube-panel: #202c25;
+  --color-chekube-ivory: #edf1eb;
+  --color-chekube-brass: #d9b36f;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Manrope", Arial, sans-serif;
+}
+@source "../*.html";
+@source "../script.js";
